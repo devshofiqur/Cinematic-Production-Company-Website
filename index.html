@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Productions Rayn — Cinematic creative production company. We craft compelling visual stories." />
+  <title>Productions Rayn | Cinematic Creative Production</title>
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Google Fonts: Cormorant Garamond (display) + Montserrat (body) -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+
+  <!-- Font Awesome for icons (no SVG) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container-fluid px-4 px-lg-5">
+      <a class="navbar-brand" href="#">
+        <span class="brand-text" data-i18n="brand">PRODUCTIONS RAYN</span>
+      </a>
+
+      <div class="d-flex align-items-center gap-3 ms-auto">
+        <!-- Language Toggle -->
+        <div class="lang-switcher d-none d-md-flex gap-1">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <span class="lang-sep">|</span>
+          <button class="lang-btn" data-lang="fr">FR</button>
+          <span class="lang-sep">|</span>
+          <button class="lang-btn" data-lang="ar">AR</button>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
+        </button>
+
+        <!-- Hamburger -->
+        <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-4 gap-2 text-end text-lg-start py-3 py-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav_about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services" data-i18n="nav_services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio" data-i18n="nav_portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reviews" data-i18n="nav_reviews">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav_contact">Contact</a></li>
+          <!-- Mobile lang -->
+          <li class="nav-item d-md-none mt-2">
+            <div class="lang-switcher d-flex gap-2">
+              <button class="lang-btn active" data-lang="en">EN</button>
+              <button class="lang-btn" data-lang="fr">FR</button>
+              <button class="lang-btn" data-lang="ar">AR</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section id="hero" class="hero-section">
+    <!-- Video Background -->
+    <div class="hero-video-wrap">
+      <video autoplay muted loop playsinline preload="none" class="hero-video" poster="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1920&q=80">
+        <!-- Replace src with actual MP4 -->
+        <source src="https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_1MB.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="hero-content container-fluid px-4 px-lg-5">
+      <div class="row min-vh-100 align-items-center">
+        <div class="col-12 col-lg-8">
+          <p class="hero-eyebrow" data-i18n="hero_eyebrow">Creative Production House</p>
+          <h1 class="hero-title" data-i18n="hero_title">We Craft<br /><em>Visual Stories</em><br />That Last.</h1>
+          <p class="hero-sub" data-i18n="hero_sub">From concept to final cut — cinematic, purposeful, unforgettable.</p>
+          <div class="hero-ctas d-flex flex-wrap gap-3 mt-4">
+            <a href="#contact" class="btn btn-primary-rayn" data-i18n="cta_quote">Request a Quote</a>
+            <a href="#portfolio" class="btn btn-ghost-rayn" data-i18n="cta_work">View Our Work</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-hint">
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+  <section id="about" class="section-block">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="row align-items-center g-5">
+        <div class="col-12 col-lg-5" data-reveal>
+          <div class="about-img-wrap">
+            <img
+              src="https://cdn.rayn.ag/cdn/images/userstories/user-stories-agritechtomorrow.jpg"
+              srcset="https://st.hzcdn.com/simgs/e6e107dd04473965_14-1781/_.jpg,
+                      https://cdn.rayn.ag/cdn/images/userstories/user-stories-agritechtomorrow.jpg"
+              sizes="(max-width: 992px) 100vw, 45vw"
+              alt="Productions Rayn team at work"
+              loading="lazy"
+              class="about-img"
+            />
+            <div class="about-img-accent"></div>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6 offset-lg-1" data-reveal data-delay="100">
+          <p class="section-label" data-i18n="label_about">About Us</p>
+          <h2 class="section-title" data-i18n="about_title">A Studio Built<br /><em>on Intention</em></h2>
+          <p class="section-body" data-i18n="about_body1">Productions Rayn is a creative production company dedicated to cinematic storytelling. We work with brands, artists, and institutions to produce content that moves people — visually and emotionally.</p>
+          <p class="section-body" data-i18n="about_body2">From commercial films to documentary work, every project begins with a single question: what do you want your audience to <em>feel</em>?</p>
+          <div class="stats-row d-flex gap-4 mt-5">
+            <div class="stat-item">
+              <span class="stat-num" data-target="120">0</span><span class="stat-plus">+</span>
+              <p class="stat-label" data-i18n="stat_projects">Projects</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="8">0</span><span class="stat-plus">+</span>
+              <p class="stat-label" data-i18n="stat_years">Years</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num" data-target="40">0</span><span class="stat-plus">+</span>
+              <p class="stat-label" data-i18n="stat_clients">Clients</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ SERVICES ═══════════════════════════ -->
+  <section id="services" class="section-block section-alt">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="section-header text-center mb-5" data-reveal>
+        <p class="section-label" data-i18n="label_services">What We Do</p>
+        <h2 class="section-title" data-i18n="services_title">Our <em>Offerings</em></h2>
+      </div>
+
+      <div class="row g-4">
+        <!-- Service Card 1 -->
+        <div class="col-12 col-md-6 col-lg-4" data-reveal>
+          <div class="service-card">
+            <div class="service-img-wrap">
+              <img src="https://tvamediagroup.com/wp-content/uploads/2021/09/Production-Services.jpg" alt="Commercial Film Production" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-num">01</span>
+              <h3 class="service-title" data-i18n="srv1_title">Commercial Production</h3>
+              <p class="service-desc" data-i18n="srv1_desc">High-impact commercial films for brands ready to stand out in a crowded market.</p>
+              <button class="service-toggle" data-i18n="srv_more">Learn more <i class="fa-solid fa-arrow-right"></i></button>
+              <div class="service-expand">
+                <p data-i18n="srv1_detail">Full pre-production, on-set direction, post-production color grading and sound design included.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="col-12 col-md-6 col-lg-4" data-reveal data-delay="80">
+          <div class="service-card">
+            <div class="service-img-wrap">
+              <img src="https://images.unsplash.com/photo-1578922746465-3a80a228f223?w=600&q=75" alt="Documentary Film" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-num">02</span>
+              <h3 class="service-title" data-i18n="srv2_title">Documentary Film</h3>
+              <p class="service-desc" data-i18n="srv2_desc">Authentic, human-centered storytelling from field research to final cut.</p>
+              <button class="service-toggle" data-i18n="srv_more">Learn more <i class="fa-solid fa-arrow-right"></i></button>
+              <div class="service-expand">
+                <p data-i18n="srv2_detail">Interview direction, cinema vérité filming, archival research, and narrative structuring for broadcast-ready documentaries.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="col-12 col-md-6 col-lg-4" data-reveal data-delay="160">
+          <div class="service-card">
+            <div class="service-img-wrap">
+              <img src="https://www.roccfilm.de/wp-content/uploads/2024/03/1110454329-a79a7b819e21c6e29011836bee2929fa7c930a5863d86490fa9904484a6a37e4-d-1024x429-1.webp" alt="Event Coverage" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-num">03</span>
+              <h3 class="service-title" data-i18n="srv3_title">Event Coverage</h3>
+              <p class="service-desc" data-i18n="srv3_desc">Elegant multi-camera event films that preserve every meaningful moment.</p>
+              <button class="service-toggle" data-i18n="srv_more">Learn more <i class="fa-solid fa-arrow-right"></i></button>
+              <div class="service-expand">
+                <p data-i18n="srv3_detail">Corporate events, galas, cultural ceremonies, and private commissions. Delivered as cinema-grade films, not simple recordings.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Card 4 -->
+        <div class="col-12 col-md-6 col-lg-4" data-reveal>
+          <div class="service-card">
+            <div class="service-img-wrap">
+              <img src="https://content.jdmagicbox.com/v2/comp/panchkula/h4/0172px172.x172.250418043202.h4h4/catalogue/sandeep-photography-morni-panchkula-photographers-mm3jqrxytt.jpg" alt="Photography" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-num">04</span>
+              <h3 class="service-title" data-i18n="srv4_title">Photography</h3>
+              <p class="service-desc" data-i18n="srv4_desc">Editorial and commercial photography with a cinematic eye for light and composition.</p>
+              <button class="service-toggle" data-i18n="srv_more">Learn more <i class="fa-solid fa-arrow-right"></i></button>
+              <div class="service-expand">
+                <p data-i18n="srv4_detail">Portrait, product, architectural, and event photography. Delivered with full retouching and licensing.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Card 5 -->
+        <div class="col-12 col-md-6 col-lg-4" data-reveal data-delay="80">
+          <div class="service-card">
+            <div class="service-img-wrap">
+              <img src="https://www.needafixer.com/wp-content/uploads/moister_modern_post_production_suite_with_editor_-ar_169_-r_a721203c-6793-4c76-ae36-bad8ad3947d0_0.png" alt="Post-Production" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-num">05</span>
+              <h3 class="service-title" data-i18n="srv5_title">Post-Production</h3>
+              <p class="service-desc" data-i18n="srv5_desc">Color grading, sound design, VFX compositing, and motion graphics.</p>
+              <button class="service-toggle" data-i18n="srv_more">Learn more <i class="fa-solid fa-arrow-right"></i></button>
+              <div class="service-expand">
+                <p data-i18n="srv5_detail">Our post suite handles projects of any scale — from social reels to broadcast-quality feature films.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Card 6 -->
+        <div class="col-12 col-md-6 col-lg-4" data-reveal data-delay="160">
+          <div class="service-card">
+            <div class="service-img-wrap">
+              <img src="https://apacentrepreneur.com/wp-content/uploads/2025/07/Branded-Content.jpg" alt="Brand Content Strategy" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-num">06</span>
+              <h3 class="service-title" data-i18n="srv6_title">Brand Content</h3>
+              <p class="service-desc" data-i18n="srv6_desc">Strategic content series designed to build brand equity across digital platforms.</p>
+              <button class="service-toggle" data-i18n="srv_more">Learn more <i class="fa-solid fa-arrow-right"></i></button>
+              <div class="service-expand">
+                <p data-i18n="srv6_detail">Long-form brand storytelling, social series, behind-the-scenes content, and creator collaborations.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PORTFOLIO ═══════════════════════════ -->
+  <section id="portfolio" class="section-block">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="section-header text-center mb-5" data-reveal>
+        <p class="section-label" data-i18n="label_portfolio">Selected Work</p>
+        <h2 class="section-title" data-i18n="portfolio_title">Our <em>Portfolio</em></h2>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="portfolio-filters d-flex flex-wrap justify-content-center gap-2 mb-5" data-reveal>
+        <button class="filter-btn active" data-filter="all" data-i18n="filter_all">All</button>
+        <button class="filter-btn" data-filter="commercial" data-i18n="filter_commercial">Commercial</button>
+        <button class="filter-btn" data-filter="documentary" data-i18n="filter_doc">Documentary</button>
+        <button class="filter-btn" data-filter="event" data-i18n="filter_event">Event</button>
+        <button class="filter-btn" data-filter="photo" data-i18n="filter_photo">Photography</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="portfolio-grid row g-3" id="portfolioGrid">
+        <div class="col-12 col-md-6 col-lg-4 port-item" data-cat="commercial" data-reveal>
+          <div class="port-card" data-lightbox="img" data-src="https://images.unsplash.com/photo-1559583985-c80d8ad9b29f?w=1200&q=85" data-caption="Brand Film — Luxe Co.">
+            <img src="https://images.unsplash.com/photo-1559583985-c80d8ad9b29f?w=600&q=75" alt="Brand Film" loading="lazy" />
+            <div class="port-overlay">
+              <span class="port-cat" data-i18n="filter_commercial">Commercial</span>
+              <p class="port-title">Luxe Co. Brand Film</p>
+              <i class="fa-solid fa-expand"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 port-item" data-cat="documentary" data-reveal data-delay="60">
+          <div class="port-card" data-lightbox="video" data-src="https://www.w3schools.com/html/mov_bbb.mp4" data-caption="The River Project">
+            <img src="https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?w=600&q=75" alt="Documentary" loading="lazy" />
+            <div class="port-overlay">
+              <span class="port-cat" data-i18n="filter_doc">Documentary</span>
+              <p class="port-title">The River Project</p>
+              <i class="fa-solid fa-play"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 port-item" data-cat="event" data-reveal data-delay="120">
+          <div class="port-card" data-lightbox="img" data-src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=1200&q=85" data-caption="Gala Night 2024">
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=600&q=75" alt="Event" loading="lazy" />
+            <div class="port-overlay">
+              <span class="port-cat" data-i18n="filter_event">Event</span>
+              <p class="port-title">Gala Night 2024</p>
+              <i class="fa-solid fa-expand"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 port-item" data-cat="photo" data-reveal>
+          <div class="port-card" data-lightbox="img" data-src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=85" data-caption="Editorial Portraits">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=75" alt="Photography" loading="lazy" />
+            <div class="port-overlay">
+              <span class="port-cat" data-i18n="filter_photo">Photography</span>
+              <p class="port-title">Editorial Portraits</p>
+              <i class="fa-solid fa-expand"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 port-item" data-cat="commercial" data-reveal data-delay="60">
+          <div class="port-card" data-lightbox="video" data-src="https://www.w3schools.com/html/mov_bbb.mp4" data-caption="Horizon — TV Spot">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=600&q=75" alt="TV Spot" loading="lazy" />
+            <div class="port-overlay">
+              <span class="port-cat" data-i18n="filter_commercial">Commercial</span>
+              <p class="port-title">Horizon — TV Spot</p>
+              <i class="fa-solid fa-play"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4 port-item" data-cat="documentary" data-reveal data-delay="120">
+          <div class="port-card" data-lightbox="img" data-src="https://images.unsplash.com/photo-1479767574301-3d0baa6a7697?w=1200&q=85" data-caption="Memory &amp; Light">
+            <img src="https://cdn.create.vista.com/api/media/small/755064154/stock-photo-middle-aged-journalist-engages-professional-interview-specialist-contemporary-studio-environment" alt="Documentary" loading="lazy" />
+            <div class="port-overlay">
+              <span class="port-cat" data-i18n="filter_doc">Documentary</span>
+              <p class="port-title">Memory &amp; Light</p>
+              <i class="fa-solid fa-expand"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ LIGHTBOX ═══════════════════════════ -->
+  <div id="lightbox" class="lightbox-overlay" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="" />
+      <video id="lightboxVideo" controls style="display:none;"></video>
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════ REVIEWS ═══════════════════════════ -->
+  <section id="reviews" class="section-block section-alt">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="section-header text-center mb-5" data-reveal>
+        <p class="section-label" data-i18n="label_reviews">Client Voices</p>
+        <h2 class="section-title" data-i18n="reviews_title">What They <em>Say</em></h2>
+        <div class="google-badge mt-3">
+          <i class="fa-brands fa-google"></i>
+          <span>4.9 on Google Reviews</span>
+          <span class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </span>
+        </div>
+      </div>
+
+      <div class="reviews-track-wrap" data-reveal>
+        <div class="reviews-track" id="reviewsTrack">
+          <!-- Review 1 -->
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text" data-i18n="rev1_text">"Productions Rayn elevated our brand film beyond anything we imagined. The team's attention to detail is extraordinary."</p>
+            <div class="review-author">
+              <img src="https://i.pravatar.cc/60?img=11" alt="Client" loading="lazy" />
+              <div>
+                <strong data-i18n="rev1_name">Sophie Laurent</strong>
+                <span data-i18n="rev1_role">Marketing Director, Luxe Co.</span>
+              </div>
+            </div>
+          </div>
+          <!-- Review 2 -->
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text" data-i18n="rev2_text">"The documentary they produced for us won a regional award. True storytellers with a cinematic vision that's rare to find."</p>
+            <div class="review-author">
+              <img src="https://i.pravatar.cc/60?img=33" alt="Client" loading="lazy" />
+              <div>
+                <strong data-i18n="rev2_name">Karim Benali</strong>
+                <span data-i18n="rev2_role">Executive Producer, Canal Plus</span>
+              </div>
+            </div>
+          </div>
+          <!-- Review 3 -->
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text" data-i18n="rev3_text">"Our gala coverage was breathtaking. Every frame felt intentional. We've worked with many production houses — Rayn is simply different."</p>
+            <div class="review-author">
+              <img src="https://i.pravatar.cc/60?img=47" alt="Client" loading="lazy" />
+              <div>
+                <strong data-i18n="rev3_name">Amina Rousseau</strong>
+                <span data-i18n="rev3_role">Events Director, Fondation Arc</span>
+              </div>
+            </div>
+          </div>
+          <!-- Review 4 -->
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text" data-i18n="rev4_text">"Professional, creative, and always on time. The brand content series they produced drove a 40% increase in engagement for us."</p>
+            <div class="review-author">
+              <img src="https://i.pravatar.cc/60?img=22" alt="Client" loading="lazy" />
+              <div>
+                <strong data-i18n="rev4_name">Thomas Mbeki</strong>
+                <span data-i18n="rev4_role">CEO, Horizon Retail Group</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dots -->
+      <div class="review-dots d-flex justify-content-center gap-2 mt-4" id="reviewDots"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CTA BAND ═══════════════════════════ -->
+  <section id="cta" class="section-cta">
+    <div class="cta-bg">
+      <img src="https://images.unsplash.com/photo-1500462918059-b1a0cb512f1d?w=1920&q=75" alt="" loading="lazy" aria-hidden="true" />
+      <div class="cta-overlay"></div>
+    </div>
+    <div class="container-fluid px-4 px-lg-5 position-relative" data-reveal>
+      <div class="row justify-content-center text-center">
+        <div class="col-12 col-lg-8">
+          <p class="section-label" data-i18n="cta_label">Start a Project</p>
+          <h2 class="section-title text-white" data-i18n="cta_title">Ready to Create<br /><em>Something Extraordinary?</em></h2>
+          <p class="cta-sub" data-i18n="cta_sub">Let's talk about your vision. We'll take it from there.</p>
+          <a href="#contact" class="btn btn-primary-rayn btn-lg mt-4" data-i18n="cta_quote">Request a Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
+  <section id="contact" class="section-block">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="row g-5">
+        <div class="col-12 col-lg-5" data-reveal>
+          <p class="section-label" data-i18n="label_contact">Get In Touch</p>
+          <h2 class="section-title" data-i18n="contact_title">Let's <em>Talk</em></h2>
+          <p class="section-body" data-i18n="contact_intro">Whether you have a project brief or just an idea — we'd love to hear from you.</p>
+
+          <div class="contact-info mt-4">
+            <div class="contact-item">
+              <i class="fa-regular fa-envelope"></i>
+              <a href="mailto:contact@productionsrayn.com">contact@productionsrayn.com</a>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-phone"></i>
+              <a href="tel:+33600000000">+33 6 00 00 00 00</a>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span data-i18n="contact_location">Paris, France · Available Worldwide</span>
+            </div>
+          </div>
+
+          <div class="social-links mt-4 d-flex gap-3">
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="Vimeo"><i class="fa-brands fa-vimeo-v"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-6 offset-lg-1" data-reveal data-delay="100">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="row g-3">
+              <div class="col-12 col-sm-6">
+                <div class="form-group">
+                  <label for="fname" data-i18n="form_name">Full Name</label>
+                  <input type="text" id="fname" name="name" required placeholder="Jean Dupont" />
+                </div>
+              </div>
+              <div class="col-12 col-sm-6">
+                <div class="form-group">
+                  <label for="femail" data-i18n="form_email">Email Address</label>
+                  <input type="email" id="femail" name="email" required placeholder="you@email.com" />
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group">
+                  <label for="fphone" data-i18n="form_phone">Phone (optional)</label>
+                  <input type="tel" id="fphone" name="phone" placeholder="+33 6 00 00 00 00" />
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group">
+                  <label for="fservice" data-i18n="form_service">Service Needed</label>
+                  <select id="fservice" name="service">
+                    <option value="" data-i18n="form_select">Select a service...</option>
+                    <option value="commercial" data-i18n="srv1_title">Commercial Production</option>
+                    <option value="documentary" data-i18n="srv2_title">Documentary Film</option>
+                    <option value="event" data-i18n="srv3_title">Event Coverage</option>
+                    <option value="photo" data-i18n="srv4_title">Photography</option>
+                    <option value="post" data-i18n="srv5_title">Post-Production</option>
+                    <option value="brand" data-i18n="srv6_title">Brand Content</option>
+                  </select>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group">
+                  <label for="fmsg" data-i18n="form_message">Tell us about your project</label>
+                  <textarea id="fmsg" name="message" rows="5" required placeholder="Brief description..."></textarea>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary-rayn w-100" data-i18n="form_submit">Send Message</button>
+              </div>
+            </div>
+            <div class="form-success mt-3" id="formSuccess" style="display:none;" data-i18n="form_success">
+              Thank you! We'll be in touch shortly.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="row align-items-center g-3">
+        <div class="col-12 col-md-4">
+          <p class="footer-brand">PRODUCTIONS RAYN</p>
+        </div>
+        <div class="col-12 col-md-4 text-md-center">
+          <p class="footer-copy" data-i18n="footer_copy">&copy; 2026 Dev-Shofiqur | All rights reserved.</p>
+        </div>
+        <div class="col-12 col-md-4 text-md-end">
+          <div class="d-flex gap-3 justify-content-md-end">
+            <a href="#" class="footer-link" data-i18n="footer_privacy">Privacy</a>
+            <a href="#" class="footer-link" data-i18n="footer_legal">Legal</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backTop" class="back-top" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
